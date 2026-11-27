@@ -11,7 +11,7 @@
 </head>
 <body>
   <iframe
-    src="https://script.google.com/macros/s/AKfycbxNH5Gzfx4AJJFiSftnLmHXBLdWgUrLMsl_UCo-XJfR82od2rKprO5S6-ZC3LAlreg6cw/exec"
+    src="https://script.google.com/macros/s/AKfycbwuF0dkI06OMs_qMYLebMDksPxFzlDoHkrffhkKBZ18AXMJMrgkRncxenqVSr4MwMZL/exec"
     allow="camera; clipboard-write">
   </iframe>
 </body>
